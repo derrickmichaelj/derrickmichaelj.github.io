@@ -2,4 +2,4 @@
 title: "About"
 ---
 
-About this site
+Hello, my name is Derrick Jaskiel. I have a B.S. in Statistics from Florida State University and am currently completing a Masters of Data Science from Universtity of British Columbia.
