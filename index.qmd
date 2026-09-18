@@ -1,7 +1,68 @@
 ---
-title: "dmj_website"
+title: "Derrick Jaskiel"
+subtitle: "Data Science Portfolio"
+page-layout: full
+format:
+  html:
+    theme: cosmo
+    toc: false
+    css: styles.css
 ---
 
-This is a Quarto website.
+# Hi, I'm Derrick Jaskiel 👋
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I'm a data science graduate with a background in statistics and an interest in
+data analysis, machine learning, and data visualization.
+
+This portfolio showcases selected academic and personal projects, with an
+emphasis on using data to answer meaningful questions and communicate
+results clearly.
+
+## Projects
+
+::: {.project-grid}
+
+::: {.project-card}
+### Project 1
+
+**[BCCHR IBD Capstone](https://github.com/derrickmichaelj/BCCHR_IBD_Capstone)**
+
+A short description of the project.
+
+**Tools:** `Python` · `Pandas` · `Scikit-learn` · `SQL`
+
+[GitHub Repository](https://github.com/derrickmichaelj/BCCHR_IBD_Capstone){.btn .btn-primary}
+:::
+
+::: {.project-card}
+### Project 2
+
+**[Iris Flower Classification](https://github.com/derrickmichaelj/iris-classification-analysis)**
+
+A short description of the project.
+
+**Tools:** `R` · `Tidyverse` · `ggplot2` · `Quarto`
+
+[GitHub Repository](https://github.com/derrickmichaelj/iris-classification-analysis){.btn .btn-primary}
+:::
+
+::: {.project-card}
+### Project 3
+
+**[Amazon Music Retrieval](https://github.com/derrickmichaelj/DSCI_575_project_derrickj_slokanc)**
+
+A short description of the project.
+
+**Tools:** `Python` · `R` · `SQL` · `Shiny`
+
+[GitHub Repository](https://github.com/derrickmichaelj/DSCI_575_project_derrickj_slokanc){.btn .btn-primary}
+:::
+
+:::
+
+## About Me
+
+Personal description.
+
+[GitHub](https://github.com/derrickmichaelj) ·
+[LinkedIn](www.linkedin.com/in/derrick-jaskiel-7ba146308)
