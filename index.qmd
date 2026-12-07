@@ -18,7 +18,7 @@ This portfolio showcases selected academic and personal projects, with an
 emphasis on using data to answer meaningful questions and communicate
 results clearly.
 
-## Projects
+## UBC Master of Data Science Projects
 
 ::: {.project-grid}
 
@@ -29,7 +29,7 @@ results clearly.
 
 A short description of the project.
 
-**Tools:** `Python` · `Pandas` · `Scikit-learn` · `SQL`
+**Tools:** `Python` · `Pandas` · `R` · `R Shiny`
 
 [GitHub Repository](https://github.com/derrickmichaelj/BCCHR_IBD_Capstone){.btn .btn-primary}
 :::
@@ -56,6 +56,24 @@ A short description of the project.
 **Tools:** `Python` · `R` · `SQL` · `Shiny`
 
 [GitHub Repository](https://github.com/derrickmichaelj/DSCI_575_project_derrickj_slokanc){.btn .btn-primary}
+:::
+
+:::
+
+## Personal Projects
+
+::: {.project-grid}
+
+::: {.project-card}
+### Project 1
+
+**[Project Title](https://github.com/derrickmichaelj/BCCHR_IBD_Capstone)**
+
+A short description of the project.
+
+**Tools:** `Python` · `Pandas` · `Scikit-learn` · `SQL`
+
+[GitHub Repository](https://github.com/derrickmichaelj/BCCHR_IBD_Capstone){.btn .btn-primary}
 :::
 
 :::
